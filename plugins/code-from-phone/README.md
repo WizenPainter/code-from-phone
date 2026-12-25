@@ -4,6 +4,14 @@ A skill that helps you use the coding agent on your own computer (Claude Code, C
 
 It looks at what you already have, picks the simplest setup that fits, walks you through it one step at a time, and helps fix the usual problems.
 
+## Install
+
+In Claude Code:
+
+```
+/plugin install code-from-phone --marketplace WizenPainter/code-from-phone
+```
+
 ## Try asking
 
 1. "Help me use Claude Code from my phone."
