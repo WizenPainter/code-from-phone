@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "code-from-phone",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Set up and fix using a coding agent on your own computer from your phone: Remote Control, Codex in ChatGPT, or tmux and Tailscale.",
   "author": {
     "name": "sshai",
