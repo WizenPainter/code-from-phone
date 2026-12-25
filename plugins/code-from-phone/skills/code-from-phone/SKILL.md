@@ -10,7 +10,7 @@ Help the person reach the coding agent on their own computer from their phone, w
 
 ## 1. Look before changing anything
 
-If you can run commands on that computer, run `scripts/check.sh` from this skill's folder. It only reads: which agents, tmux, Tailscale and SSH are present, and the sleep settings. If you can't run commands (a normal chat), ask for the same facts, and give commands to paste.
+If you can run commands on that computer, use the read-only commands in `references/check.md` to see which agents, tmux, Tailscale and SSH are present, and the sleep settings. If you can't run commands (a normal chat), ask for the same facts, and give commands to paste.
 
 Ask only what you can't see: which phone, and whether they use one agent or several.
 

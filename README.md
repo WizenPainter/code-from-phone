@@ -31,7 +31,7 @@ Then ask: **"Help me use my coding agent from my phone."**
 
 ## What it does on your computer
 
-- `check.sh` reads which agents, tmux, Tailscale and SSH you have, and the sleep settings. It changes nothing and sends nothing.
+- To look first, the agent runs a few [read-only commands](plugins/code-from-phone/skills/code-from-phone/references/check.md). There are no scripts or programs in the plugin.
 - The agent is told to ask before installing anything or changing a setting.
 - It never opens a port to the internet or asks for a password.
 

@@ -21,7 +21,7 @@ In Claude Code:
 
 ## What it runs, reads and sends
 
-- One script, `skills/code-from-phone/scripts/check.sh`. It reads which agents, tmux, Tailscale and SSH are on the computer, and the sleep settings. It changes nothing, saves nothing and sends nothing.
+- To look before it suggests anything, the agent runs a few read-only commands, listed in `skills/code-from-phone/references/check.md`. They show which agents, tmux, Tailscale and SSH are on the computer, and the sleep settings. The plugin contains no scripts or programs.
 - The skill has no server, no account and no tracking. It collects no data.
 - The agent is told to ask before it installs anything or changes a setting, never to ask for passwords or keys, and never to open a port to the internet.
 
