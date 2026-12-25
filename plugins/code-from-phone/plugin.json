@@ -1,0 +1,49 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "code-from-phone",
+  "version": "1.0.0",
+  "description": "Set up and fix using a coding agent on your own computer from your phone: Remote Control, Codex in ChatGPT, or tmux and Tailscale.",
+  "author": {
+    "name": "sshai",
+    "url": "https://www.sshai.co"
+  },
+  "homepage": "https://github.com/WizenPainter/code-from-phone",
+  "repository": "https://github.com/WizenPainter/code-from-phone",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "opencode",
+    "phone",
+    "iphone",
+    "android",
+    "tailscale",
+    "tmux",
+    "ssh",
+    "remote"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Code from Phone",
+        "shortDescription": "Run coding agents from a phone",
+        "longDescription": "Helps you reach the coding agent on your own computer from your phone. It looks at what you already have, picks the simplest setup that fits, walks you through it, and fixes the usual problems: dropped connections, a sleeping computer, sessions that disappear and missing alerts. Works with Claude Code, Codex, OpenCode and other terminal agents. Made by sshai, which also makes an iPhone app for this; the skill doesn't need it.",
+        "developerName": "sshai",
+        "category": "Productivity",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://github.com/WizenPainter/code-from-phone",
+        "supportURL": "https://www.sshai.co/support",
+        "privacyPolicyURL": "https://www.sshai.co/privacy",
+        "termsOfServiceURL": "https://www.sshai.co/terms",
+        "defaultPrompt": [
+          "Help me use my coding agent from my phone.",
+          "My phone can't reach the agent on my computer. Find out why."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

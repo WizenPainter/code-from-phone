@@ -1,0 +1,24 @@
+{
+  "name": "code-from-phone",
+  "version": "1.0.0",
+  "description": "Set up and fix using a coding agent on your own computer from your phone: Remote Control, Codex in ChatGPT, or tmux and Tailscale.",
+  "author": {
+    "name": "sshai",
+    "url": "https://www.sshai.co"
+  },
+  "homepage": "https://github.com/WizenPainter/code-from-phone",
+  "repository": "https://github.com/WizenPainter/code-from-phone",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "opencode",
+    "phone",
+    "iphone",
+    "android",
+    "tailscale",
+    "tmux",
+    "ssh",
+    "remote"
+  ]
+}

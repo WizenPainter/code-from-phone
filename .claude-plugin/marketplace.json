@@ -1,0 +1,8 @@
+{
+  "name": "code-from-phone",
+  "owner": { "name": "sshai", "url": "https://www.sshai.co" },
+  "description": "Use your coding agent from your phone",
+  "plugins": [
+    { "name": "code-from-phone", "source": "./plugins/code-from-phone", "description": "Set up and fix using Claude Code, Codex or OpenCode on your computer from your phone." }
+  ]
+}
